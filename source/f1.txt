@@ -1,0 +1,5 @@
+go_up()
+go_up()
+go_up()
+go_up()
+go_up()

@@ -1,0 +1,12 @@
+if up_key:
+    go_up()
+    go_up()
+elif down_key:
+    go_down()
+    go_down()
+elif left_key:
+    go_left()
+    go_left()
+elif right_key:
+    go_right()
+    go_right()
